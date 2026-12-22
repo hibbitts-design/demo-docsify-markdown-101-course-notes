@@ -1,5 +1,23 @@
 # Changelog
 
+## [v2.3.23](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.23)
+### 12/22/2026
+
+**New:**
+* Font Awesome 7.3.1 (was 6.6.0), with its newer icons such as Internet Archive (`:fab fa-internet-archive:`)
+
+## [v2.3.22](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.22)
+### 12/22/2026
+
+**Bugfix:**
+* With a cover page and no navbar, Get started goes right to the first heading
+
+## [v2.3.21](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.21)
+### 12/21/2026
+
+**Improved:**
+* Pages embedded in an LMS also keep their light link colours, with the dark colour examples in theme.css and custom.css now set to skip them
+
 ## [v2.3.20](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.20)
 ### 12/20/2026
 
